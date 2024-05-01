@@ -1,4 +1,4 @@
-## Migration Guide v4.0
+## Migration Guide v4.0 (prerelease, internal use only)
 The following steps need to be performed to update an existing v3.* implementation to v4.0:
 
 #### Omit APIKey/UserToken 
