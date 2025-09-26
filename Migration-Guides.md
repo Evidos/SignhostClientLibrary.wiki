@@ -1,1 +1,1 @@
-* [v4.0](https://github.com/Evidos/SignhostClientLibrary/wiki/Migration-Guide-v4.0) (prerelease, internal use only)
+* [v4](https://github.com/Evidos/SignhostClientLibrary/wiki/Migration-Guide-v4)
