@@ -1,4 +1,4 @@
-## Migration Guide v4.0
+## Migration Guide v4
 The following steps need to be performed to update an existing v3.* implementation to v4.0:
 
 #### Handle nullability DaysToRemind property
